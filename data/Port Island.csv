@@ -1,0 +1,458 @@
+GROUP,SITE
+HEADING,SITE_ID,SITE_NAME,SITE_LAT,SITE_LON,SITE_GEOL,SITE_REM
+DATA,184,"Port Island",34.673385,135.205767,"Af (Fill)","The area has been extensively developed for the port and the Kobe Port Office is established on a manmade wharf called Shinko Pier that is surrounded by water on three sides.  "
+
+GROUP,FLDO
+HEADING,FLDO_ID,EVNT_ID,SITE_ID,FLDO_DESC,FLDO_REVW
+DATA,210,129,184,"Settlement and ejecta near the strong motion array. Liquefaction modified recorded ground motions.",2
+
+GROUP,FLDM
+HEADING,FLDM_ID,FLDO_ID,FLDM_LAT,FLDM_LON,FLDM_ELEV,FLDM_SFEV,FLDM_SNBL,FLDM_LTSP,FLDM_STTL,FLDM_STDM,FLDM_GMFR,FLDM_DESC
+DATA,210,210,34.672909,135.20196,,1,0,1,1,1,0,"Baise et al. (2001) describe ground failures with approximately 3 m of lateral deformation that caused significant damage to a caisson-type quay wall located about 400 m from the Port Island recording array."
+DATA,211,210,34.673385,135.205767,,1,1,0,1,0,0,"Cubrinovski et al. (1996) describe 30-40 cm of settlement with a 15-20 cm-thick layer of ejecta near the strong motion array."
+DATA,212,210,34.673385,135.205767,,1,0,0,0,0,2,"Elgamal et al. used the ground surface and downhole acceleration time histories to estimate the shear strain and apparent shear wave velocity of the soil between the two recorders.  Results suggested that the sandy gravel fill liquefied around 13 to 14 seconds into the ground motion."
+
+GROUP,FLDD
+HEADING,FLDD_ID,FLDO_ID,FLDD_LAT,FLDD_LON,FLDD_AZIM,FLDD_HDIS,FLDD_VDIS,FLDD_METH,FLDD_REM
+DATA,32,210,34.672909,135.20196,270,3,0,"Baise et al. (2001) approximated deformation of 3 m.  Vertical not reported.",
+DATA,33,210,34.673385,135.205767,0,0,0.4,"Cubrinovski et al. (1996) describe 30-40 cm of settlement with a 15-20 cm-thick layer of ejecta near the strong motion array.  Lateral not reported.",
+
+GROUP,GMIM
+HEADING,GMIM_ID,FLDO_ID,GMIM_LAT,GMIM_LON,GMIM_TYPE,GMIM_COMP,GMIM_VALUE,GMIM_STDDEV,GMIM_UNIT,GMIM_METHOD
+DATA,368,210,34.673385,135.205767,PGA,RotD50,0.316,,g,"Calculated from recorded ground motion"
+DATA,369,210,34.673385,135.205767,PGV,RotD50,0.731,,m/s,"Calculated from recorded ground motion"
+DATA,370,210,34.673385,135.205767,PGD,RotD50,35.3,,cm,"Calculated from recorded ground motion"
+DATA,371,210,34.673385,135.205767,"Duration (D5,75)",RotD50,3.2,,s,"Calculated from recorded ground motion"
+DATA,372,210,34.673385,135.205767,"Duration (D5,95)",RotD50,11.5,,s,"Calculated from recorded ground motion"
+DATA,373,210,34.673385,135.205767,"Arias Intensity",RotD50,1.8,,m/s,"Calculated from recorded ground motion"
+DATA,374,210,34.673385,135.205767,SA(0.200s),RotD50,0.428,,g,"Calculated from recorded ground motion"
+DATA,375,210,34.673385,135.205767,SA(1.000s),RotD50,0.932,,g,"Calculated from recorded ground motion"
+DATA,3238,210,34.67322633,135.204498,PGA,RotD50,0.511431,0.395299,g,"Within-event residuals interpolated using Kriging (Pretell et al. 2023)"
+DATA,3778,210,34.67322633,135.204498,PGV,RotD50,0.869272,0.473162,m/s,"Within-event residuals interpolated using Kriging (Pretell et al. 2023)"
+DATA,4311,210,34.67322633,135.204498,CAV,RotD50,29.0577,0.377473,m/s,"Within-event residuals interpolated using Kriging (Pretell et al. 2023)"
+DATA,4855,210,34.67322633,135.204498,"Arias Intensity",RotD50,11.066,0.828395,m/s,"Within-event residuals interpolated using Kriging (Pretell et al. 2023)"
+
+GROUP,EVNT
+HEADING,EVNT_ID,EVNT_EQID,EVNT_NM,EVNT_YR,EVNT_MD,EVNT_HM,HYPO_LAT,HYPO_LON,HYPO_DT,EVNT_MAG,MAG_TY,MAG_UNCK,MAG_UNCST,EVNT_MO,EVNT_MECH,EVNT_RUP,EVNT_FFMOD,EVNT_STRIKE,EVNT_RAKE,EVNT_DIP
+DATA,129,129,"Kobe, Japan",1995,116,2046,34.596,135.011,17.9,6.9,Mw,0.081,0.028,2.51E+26,0,1,1,230,180,85
+
+GROUP,TEST
+HEADING,TEST_ID,SITE_ID,TEST_NAME,TEST_TYPE,TEST_LAT,TEST_LON,TEST_ELEV,TEST_REM,TEST_REVW
+DATA,949,184,B-1,BORH,34.673385,135.205767,,"Boring at Port Island array described by Shibata",2
+DATA,950,184,"B-1 vs",GINV,34.673385,135.205767,,"Shear wave velocity profile in B-1",2
+DATA,951,184,B-2,BORH,34.673385,135.205767,,"Boring at Port Island array described by Inagaki",2
+DATA,952,184,B-3,BORH,34.673385,135.205767,,"N-values in boring after earthquake described by Shibata",2
+DATA,953,184,"B-1 vs 2",GINV,34.673385,135.205767,,"Suspension loggin in B-1 after Kobe earthquake",2
+DATA,954,184,T-4,TEPT,34.680982,135.212111,,"Frozen samples described by Ishihara 1996",2
+DATA,5213,184,P-54,BORH,34.67461301,135.2075924,,"Locations are from Hamada's personal files. Located on unimproved region.",0
+
+GROUP,GINV
+HEADING,GINV_ID,TEST_ID,GINV_TYPE,GINV_CONF,GINV_CREW,GINV_STAR,GINV_ENDD
+DATA,20,950,Downhole,,"Downhole seismic velocity in B-1 before Kobe earthquake described by Shibata",,
+DATA,21,953,"Suspension logging",,"Suspension logging seismic velocity in B-1 after Kobe earthquake described by Shibata",,
+
+GROUP,GIND
+HEADING,GIND_ID,GINV_ID,GIND_DPTH,GIND_VS,GIND_VP
+DATA,2280,20,0,170,260
+DATA,2281,20,2,170,260
+DATA,2282,20,2,170,330
+DATA,2283,20,5,170,330
+DATA,2284,20,5,210,780
+DATA,2285,20,12.5,210,780
+DATA,2286,20,12.5,210,1480
+DATA,2287,20,19,210,1480
+DATA,2288,20,19,180,1180
+DATA,2289,20,27,180,1180
+DATA,2290,20,27,245,1330
+DATA,2291,20,33,245,1330
+DATA,2292,20,33,305,1530
+DATA,2293,20,50,305,1530
+DATA,2294,20,50,350,1610
+DATA,2295,20,62,350,1610
+DATA,2296,20,62,303,1610
+DATA,2297,20,79,303,1610
+DATA,2298,20,79,320,2000
+DATA,2299,20,85,320,2000
+DATA,2300,21,0,90,230
+DATA,2301,21,2.5,90,230
+DATA,2302,21,2.5,130,430
+DATA,2303,21,7.75,130,430
+DATA,2304,21,7.75,200,1410
+DATA,2305,21,15,200,1410
+DATA,2306,21,15,180,1550
+DATA,2307,21,27.5,180,1550
+DATA,2308,21,27.5,230,1720
+DATA,2309,21,30,230,1720
+DATA,2310,21,30,170,1600
+DATA,2311,21,31.5,170,1600
+DATA,2312,21,31.5,230,1630
+DATA,2313,21,37.5,230,1630
+DATA,2314,21,37.5,330,1740
+DATA,2315,21,60,330,1740
+DATA,2316,21,60,280,1560
+DATA,2317,21,81.5,280,1560
+DATA,2318,21,81.5,450,1900
+DATA,2319,21,86,450,1900
+
+GROUP,BORH
+HEADING,BORH_ID,TEST_ID,BORH_TYPE,BORH_RIG,BORH_DIA,BORH_CREW,BORH_MECH,BORH_METH,BORH_STAR,BORH_ENDD,BORH_REM
+DATA,404,949,Unknown,,,,,,,,"Boring for downhole recording array"
+DATA,405,951,Unknown,,,,,,,,"Boring near downhole array described by Inagaki et al"
+DATA,406,952,Unknown,,,,,,,,"Reconnaissance boring described by Shibata et al."
+DATA,2417,5213,Unknown,,,,,,,,"Digitized from Cross-Section EEE'. The elevation is TP-6.4m"
+
+GROUP,DETL
+HEADING,DETL_ID,TEST_ID,DETL_DEPTH,DETL_DESC
+DATA,346,949,,"Interbedded clay layer about 1 m-thick"
+DATA,347,949,,"Interbedded clay layer about 1 m-thick"
+DATA,348,949,,"Interbedded clay layer about 1 m-thick"
+DATA,349,949,,"Interbedded clay layer about 1.2 m-thick"
+DATA,350,949,,"Interbedded clay layer about 1 m-thick"
+DATA,351,952,,"sandy clay below 26.7 m"
+DATA,352,952,,"thin layer of silty sand less than 1 m-thick"
+
+GROUP,SAMP
+HEADING,SAMP_ID,SAMP_NAME,SAMP_TYPE,SAMP_TOP,SAMP_BASE,SAMP_SDIA,SAMP_DATE,SAMP_REC,SAMP_DESC,SAMP_REM,TEST_ID
+DATA,9174,-,"SPT split-spoon",1,1.45,,,,,,949
+DATA,9175,-,"SPT split-spoon",2,2.45,,,,,,949
+DATA,9176,-,"SPT split-spoon",3,3.45,,,,,,949
+DATA,9177,-,"SPT split-spoon",4,4.45,,,,,,949
+DATA,9178,-,"SPT split-spoon",5,5.45,,,,,,949
+DATA,9179,-,"SPT split-spoon",6,6.45,,,,,,949
+DATA,9180,-,"SPT split-spoon",7,7.45,,,,,,949
+DATA,9181,-,"SPT split-spoon",8,8.45,,,,,,949
+DATA,9182,-,"SPT split-spoon",9,9.45,,,,,,949
+DATA,9183,-,"SPT split-spoon",10,10.45,,,,,,949
+DATA,9184,-,"SPT split-spoon",11,11.45,,,,,,949
+DATA,9185,-,"SPT split-spoon",12,12.45,,,,,,949
+DATA,9186,-,"SPT split-spoon",13,13.45,,,,,,949
+DATA,9187,-,"SPT split-spoon",14,14.45,,,,,,949
+DATA,9188,-,"SPT split-spoon",15,15.45,,,,,,949
+DATA,9189,-,"SPT split-spoon",16,16.45,,,,,,949
+DATA,9190,-,"SPT split-spoon",17,17.45,,,,,,949
+DATA,9191,-,"SPT split-spoon",18,18.45,,,,,,949
+DATA,9192,-,"SPT split-spoon",19,19.45,,,,,,949
+DATA,9193,-,"SPT split-spoon",20,20.45,,,,,,949
+DATA,9194,-,"SPT split-spoon",21,21.45,,,,,,949
+DATA,9195,-,"SPT split-spoon",22,22.45,,,,,,949
+DATA,9196,-,"SPT split-spoon",23,23.45,,,,,,949
+DATA,9197,-,"SPT split-spoon",24,24.45,,,,,,949
+DATA,9198,-,"SPT split-spoon",25,25.45,,,,,,949
+DATA,9199,-,"SPT split-spoon",26,26.45,,,,,,949
+DATA,9200,-,"SPT split-spoon",27,27.45,,,,,,949
+DATA,9201,-,"SPT split-spoon",28,28.45,,,,,,949
+DATA,9202,-,"SPT split-spoon",29,29.45,,,,,,949
+DATA,9203,-,"SPT split-spoon",30,30.45,,,,,,949
+DATA,9204,-,"SPT split-spoon",31,31.45,,,,,,949
+DATA,9205,-,"SPT split-spoon",32,32.45,,,,,,949
+DATA,9206,-,"SPT split-spoon",33,33.45,,,,,,949
+DATA,9207,-,"SPT split-spoon",34,34.45,,,,,,949
+DATA,9208,-,"SPT split-spoon",35,35.45,,,,,,949
+DATA,9209,-,"SPT split-spoon",36,36.45,,,,,,949
+DATA,9210,-,"SPT split-spoon",37,37.45,,,,,,949
+DATA,9211,-,"SPT split-spoon",38,38.45,,,,,,949
+DATA,9212,-,"SPT split-spoon",39,39.45,,,,,,949
+DATA,9213,-,"SPT split-spoon",40,40.45,,,,,,949
+DATA,9214,-,"SPT split-spoon",41,41.45,,,,,,949
+DATA,9215,-,"SPT split-spoon",42,42.45,,,,,,949
+DATA,9216,-,"SPT split-spoon",43,43.45,,,,,,949
+DATA,9217,-,"SPT split-spoon",44,44.45,,,,,,949
+DATA,9218,-,"SPT split-spoon",45,45.45,,,,,,949
+DATA,9219,-,"SPT split-spoon",46,46.45,,,,,,949
+DATA,9220,-,"SPT split-spoon",47,47.45,,,,,,949
+DATA,9221,-,"SPT split-spoon",48,48.45,,,,,,949
+DATA,9222,-,"SPT split-spoon",49,49.45,,,,,,949
+DATA,9223,-,"SPT split-spoon",50,50.45,,,,,,949
+DATA,9224,-,"SPT split-spoon",51,51.45,,,,,,949
+DATA,9225,-,"SPT split-spoon",52,52.45,,,,,,949
+DATA,9226,-,"SPT split-spoon",53,53.45,,,,,,949
+DATA,9227,-,"SPT split-spoon",54,54.45,,,,,,949
+DATA,9228,-,"SPT split-spoon",55,55.45,,,,,,949
+DATA,9229,-,"SPT split-spoon",56,56.45,,,,,,949
+DATA,9230,-,"SPT split-spoon",57,57.45,,,,,,949
+DATA,9231,-,"SPT split-spoon",58,58.45,,,,,,949
+DATA,9232,-,"SPT split-spoon",59,59.45,,,,,,949
+DATA,9233,-,"SPT split-spoon",60,60.45,,,,,,949
+DATA,9234,-,"SPT split-spoon",61,61.45,,,,,,949
+DATA,9235,-,"SPT split-spoon",62,62.45,,,,,,949
+DATA,9236,-,"SPT split-spoon",63,63.45,,,,,,949
+DATA,9237,-,"SPT split-spoon",64,64.45,,,,,,949
+DATA,9238,-,"SPT split-spoon",65,65.45,,,,,,949
+DATA,9239,-,"SPT split-spoon",66,66.45,,,,,,949
+DATA,9240,-,"SPT split-spoon",67,67.45,,,,,,949
+DATA,9241,-,"SPT split-spoon",68,68.45,,,,,,949
+DATA,9242,-,"SPT split-spoon",69,69.45,,,,,,949
+DATA,9243,-,"SPT split-spoon",70,70.45,,,,,,949
+DATA,9244,-,"SPT split-spoon",71,71.45,,,,,,949
+DATA,9245,-,"SPT split-spoon",72,72.45,,,,,,949
+DATA,9246,-,"SPT split-spoon",73,73.45,,,,,,949
+DATA,9247,-,"SPT split-spoon",74,74.45,,,,,,949
+DATA,9248,-,"SPT split-spoon",75,75.45,,,,,,949
+DATA,9249,-,"SPT split-spoon",76,76.45,,,,,,949
+DATA,9250,-,"SPT split-spoon",77,77.45,,,,,,949
+DATA,9251,-,"SPT split-spoon",78,78.45,,,,,,949
+DATA,9252,-,"SPT split-spoon",79,79.45,,,,,,949
+DATA,9253,-,"SPT split-spoon",80,80.45,,,,,,949
+DATA,9254,-,"SPT split-spoon",81,81.45,,,,,,949
+DATA,9255,-,"SPT split-spoon",82,82.45,,,,,,949
+DATA,9256,-,"SPT split-spoon",83,83.45,,,,,,949
+DATA,9257,-,"SPT split-spoon",84,84.45,,,,,,949
+DATA,9258,-,"SPT split-spoon",85,85.45,,,,,,949
+DATA,9259,-,"SPT split-spoon",0,0.45,,,,,,951
+DATA,9260,-,"SPT split-spoon",1,1.45,,,,,,951
+DATA,9261,-,"SPT split-spoon",2,2.45,,,,,,951
+DATA,9262,-,"SPT split-spoon",3,3.45,,,,,,951
+DATA,9263,-,"SPT split-spoon",4,4.45,,,,,,951
+DATA,9264,-,"SPT split-spoon",5,5.45,,,,,,951
+DATA,9265,-,"SPT split-spoon",6,6.45,,,,,,951
+DATA,9266,-,"SPT split-spoon",7,7.45,,,,,,951
+DATA,9267,-,"SPT split-spoon",8,8.45,,,,,,951
+DATA,9268,-,"SPT split-spoon",9,9.45,,,,,,951
+DATA,9269,-,"SPT split-spoon",10,10.45,,,,,,951
+DATA,9270,-,"SPT split-spoon",11,11.45,,,,,,951
+DATA,9271,-,"SPT split-spoon",12,12.45,,,,,,951
+DATA,9272,-,"SPT split-spoon",13,13.45,,,,,,951
+DATA,9273,-,"SPT split-spoon",14,14.45,,,,,,951
+DATA,9274,-,"SPT split-spoon",15,15.45,,,,,,951
+DATA,9275,-,"SPT split-spoon",1,1.45,,,,,,952
+DATA,9276,-,"SPT split-spoon",2,2.45,,,,,,952
+DATA,9277,-,"SPT split-spoon",3,3.45,,,,,,952
+DATA,9278,-,"SPT split-spoon",4,4.45,,,,,,952
+DATA,9279,-,"SPT split-spoon",5,5.45,,,,,,952
+DATA,9280,-,"SPT split-spoon",6,6.45,,,,,,952
+DATA,9281,-,"SPT split-spoon",7,7.45,,,,,,952
+DATA,9282,-,"SPT split-spoon",8,8.45,,,,,,952
+DATA,9283,-,"SPT split-spoon",9,9.45,,,,,,952
+DATA,9284,-,"SPT split-spoon",10,10.45,,,,,,952
+DATA,9285,-,"SPT split-spoon",11,11.45,,,,,,952
+DATA,9286,-,"SPT split-spoon",12,12.45,,,,,,952
+DATA,9287,-,"SPT split-spoon",13,13.45,,,,,,952
+DATA,9288,-,"SPT split-spoon",14,14.45,,,,,,952
+DATA,9289,-,"SPT split-spoon",15,15.45,,,,,,952
+DATA,9290,-,"SPT split-spoon",16,16.45,,,,,,952
+DATA,9291,-,"SPT split-spoon",17,17.45,,,,,,952
+DATA,9292,-,"SPT split-spoon",18,18.45,,,,,,952
+DATA,9293,-,"SPT split-spoon",19,19.45,,,,,,952
+DATA,9294,-,"SPT split-spoon",20,20.45,,,,,,952
+DATA,9295,-,"SPT split-spoon",21,21.45,,,,,,952
+DATA,9296,-,"SPT split-spoon",23,23.45,,,,,,952
+DATA,9297,-,"SPT split-spoon",24,24.45,,,,,,952
+DATA,9298,-,"SPT split-spoon",26,26.45,,,,,,952
+DATA,9299,-,"SPT split-spoon",27,27.45,,,,,,952
+DATA,9300,-,"SPT split-spoon",28,28.45,,,,,,952
+DATA,9301,-,"SPT split-spoon",29,29.45,,,,,,952
+DATA,9302,-,"SPT split-spoon",30,30.45,,,,,,952
+DATA,9303,-,"SPT split-spoon",31,31.45,,,,,,952
+DATA,9304,-,"SPT split-spoon",32,32.45,,,,,,952
+DATA,9305,-,"SPT split-spoon",34,34.45,,,,,,952
+DATA,9306,-,"Block sample",,,,,,"Undisturbed, frozen block soil samples were collected from an excavation approximately 1 km northeast of the Port Island downhole recording array.  ",,954
+DATA,37508,P-54-1,"SPT Sampler",8.98,9.43,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37509,P-54-2,"SPT Sampler",15.99,16.44,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37510,P-54-3,"SPT Sampler",17.36,17.81,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37511,P-54-4,"SPT Sampler",18.48,18.93,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37512,P-54-5,"SPT Sampler",20.35,20.8,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37513,P-54-6,"SPT Sampler",21.81,22.26,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+DATA,37514,P-54-7,"SPT Sampler",23.06,23.51,,,,,"The sample base is assumed to align with the N values that were digitized. The top of the sample is assumed to be 45cm above the base.",5213
+
+GROUP,ISPT
+HEADING,ISPT_ID,SAMP_ID,ISPT_TOP,ISPT_RODL,ISPT_TPEN,ISPT_NVAL,ISPT_ERAT,ISPT_EMET,ISPT_REM
+DATA,8978,9174,1.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8979,9175,2.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8980,9176,3.15,,30,6,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8981,9177,4.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8982,9178,5.15,,30,3,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8983,9179,6.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8984,9180,7.15,,30,6,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8985,9181,8.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8986,9182,9.15,,30,6,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8987,9183,10.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8988,9184,11.15,,30,6,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8989,9185,12.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8990,9186,13.15,,30,6,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8991,9187,14.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8992,9188,15.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8993,9189,16.15,,30,16,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8994,9190,17.15,,30,3,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8995,9191,18.15,,30,14,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8996,9192,19.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8997,9193,20.15,,30,3,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8998,9194,21.15,,30,3,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,8999,9195,22.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9000,9196,23.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9001,9197,24.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9002,9198,25.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9003,9199,26.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9004,9200,27.15,,30,4,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9005,9201,28.15,,30,5,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9006,9202,29.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9007,9203,30.15,,30,7,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9008,9204,31.15,,30,38,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9009,9205,32.15,,30,15,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9010,9206,33.15,,30,10,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9011,9207,34.15,,30,17,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9012,9208,35.15,,30,19,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9013,9209,36.15,,30,14,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9014,9210,37.15,,30,16,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9015,9211,38.15,,30,47,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9016,9212,39.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9017,9213,40.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9018,9214,41.15,,30,8,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9019,9215,42.15,,30,33,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9020,9216,43.15,,30,32,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9021,9217,44.15,,30,40,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9022,9218,45.15,,30,37,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9023,9219,46.15,,30,20,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9024,9220,47.15,,30,43,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9025,9221,48.15,,30,43,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9026,9222,49.15,,30,45,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9027,9223,50.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9028,9224,51.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9029,9225,52.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9030,9226,53.15,,30,47,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9031,9227,54.15,,30,26,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9032,9228,55.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9033,9229,56.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9034,9230,57.15,,30,21,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9035,9231,58.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9036,9232,59.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9037,9233,60.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9038,9234,61.15,,30,17,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9039,9235,62.15,,30,14,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9040,9236,63.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9041,9237,64.15,,30,13,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9042,9238,65.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9043,9239,66.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9044,9240,67.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9045,9241,68.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9046,9242,69.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9047,9243,70.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9048,9244,71.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9049,9245,72.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9050,9246,73.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9051,9247,74.15,,30,11,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9052,9248,75.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9053,9249,76.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9054,9250,77.15,,30,12,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9055,9251,78.15,,30,13,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9056,9252,79.15,,30,13,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9057,9253,80.15,,30,14,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9058,9254,81.15,,30,14,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9059,9255,82.15,,30,24,,,"SPT value digitized from Elgamal et al. (1996) log"
+DATA,9060,9256,83.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9061,9257,84.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9062,9258,85.15,,30,50,,,"SPT value digitized from Elgamal et al. (1996) log - ISPT_TPEN inferred"
+DATA,9063,9259,0.15,,30,16,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9064,9260,1.15,,30,11,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9065,9261,2.15,,30,7,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9066,9262,3.15,,30,13,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9067,9263,4.15,,30,18,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9068,9264,5.15,,30,11,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9069,9265,6.15,,30,9,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9070,9266,7.15,,30,19,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9071,9267,8.15,,30,11,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9072,9268,9.15,,30,9,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9073,9269,10.15,,30,10,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9074,9270,11.15,,30,12,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9075,9271,12.15,,30,17,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9076,9272,13.15,,30,14,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9077,9273,14.15,,30,12,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9078,9274,15.15,,30,14,,,"SPT value digitized from Ingaki et al. (1996) log"
+DATA,9079,9275,1.15,,30,9,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9080,9276,2.15,,30,6,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9081,9277,3.15,,30,7,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9082,9278,4.15,,30,11,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9083,9279,5.15,,30,7,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9084,9280,6.15,,30,10,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9085,9281,7.15,,30,10,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9086,9282,8.15,,30,8,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9087,9283,9.15,,30,14,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9088,9284,10.15,,30,12,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9089,9285,11.15,,30,9,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9090,9286,12.15,,30,10,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9091,9287,13.15,,30,13,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9092,9288,14.15,,30,6,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9093,9289,15.15,,30,9,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9094,9290,16.15,,30,29,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9095,9291,17.15,,30,14,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9096,9292,18.15,,30,6,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9097,9293,19.15,,30,4,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9098,9294,20.15,,30,5,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9099,9295,21.15,,30,5,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9100,9296,23.15,,30,5,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9101,9297,24.15,,30,5,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9102,9298,26.15,,30,5,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9103,9299,27.15,,30,6,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9104,9300,28.15,,30,28,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9105,9301,29.15,,30,7,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9106,9302,30.15,,30,13,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9107,9303,31.15,,30,14,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9108,9304,32.15,,30,23,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,9109,9305,34.15,,30,15,,,"SPT value digitized from Shibata et al. (1996) log"
+DATA,29277,37508,9.13,,30,1,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29278,37509,16.14,,30,6,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29279,37510,17.51,,30,12,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29280,37511,18.63,,30,36,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29281,37512,20.5,,30,43,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29282,37513,21.96,,30,31,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% . "
+DATA,29283,37514,23.21,,30,55,73,,"The reported N values are lower than the US standard due to the higher Energy ratio.  Iai et. al. (1989) suggest using an average Japanese SPT energy ratio of 73% ."
+
+GROUP,SPEC
+HEADING,SPEC_ID,SAMP_ID,SPEC_REF,SPEC_TOP,SPEC_BASE,SPEC_CREW,SPEC_REM
+DATA,1277,9306,-,,,,"Undisturbed, frozen block soil samples were collected from an excavation approximately 1 km northeast of the Port Island downhole recording array.  These samples were trimmed to 7.5 cm-diameter by 15 cm-tall and were placed in a triaxial cell to thaw.  "
+
+GROUP,GRAG
+HEADING,GRAG_ID,SPEC_ID,GRAG_METH,GRAG_REM
+DATA,295,1277,,"Grain size distribution provided by Ishihara et al. (1996)"
+
+GROUP,GRAT
+HEADING,GRAT_ID,GRAG_ID,GRAT_SIZE,GRAT_PERP
+DATA,1526,295,0.074,3
+DATA,1527,295,0.149,7
+DATA,1528,295,0.25,12
+DATA,1529,295,0.42,19
+DATA,1530,295,0.841,33
+DATA,1531,295,2,51
+DATA,1532,295,4.76,70
+DATA,1533,295,9.51,87
+DATA,1534,295,12.7,94
+DATA,1535,295,19,100
+
+GROUP,OTHR
+HEADING,OTHR_ID,SPEC_ID,OTHR_NAME,OTHR_TYPE,OTHR_DESC
+DATA,48,1277,,Triaxial-cyclic,"The frozed block samples described by Ishihara were trimmed to 7.5 cm-diameter by 15 cm-tall and were placed in a triaxial cell to thaw.  The samples were consolidated to various preconsolidation pressures, then rebounded to 1 atm for cyclic triaxial testing."
+
+GROUP,STRA
+HEADING,STRA_ID,TEST_ID,STRA_TOP,STRA_BASE,STRA_USCS,STRA_COL,STRA_DESC
+DATA,4016,949,0,5,,,"Sandy gravel fill (Masado)"
+DATA,4017,949,5,12.5,,,"Saturated sandy gravel fill (Masado)"
+DATA,4018,949,12.5,19,,,"Sand with gravel fill"
+DATA,4019,949,19,27,,,"Alluvial clay"
+DATA,4020,949,27,37,,,"Alluvial sand"
+DATA,4021,949,37,61,,,"Diluvial sand with gravel"
+DATA,4022,949,61,83,,,"Diluvial clay"
+DATA,4023,949,83,85,,,"Sand with gravel"
+DATA,4024,952,0,4.7,,,"Gravel fill"
+DATA,4025,952,4.7,15.7,,,"Gravel fill"
+DATA,4026,952,15.7,17.7,,,"Sand and gravel fill"
+DATA,4027,952,17.7,29.65,,,Clay
+DATA,4028,952,29.65,34.8,,,"Silty sand with gravel"
+DATA,18591,5213,0,3.58,,,"Gravelly Sand Fill"
+DATA,18592,5213,3.58,9.94,,,Silt
+DATA,18593,5213,9.94,15.55,,,"Clay with Silt"
+DATA,18594,5213,15.55,17.34,,,Sand
+DATA,18595,5213,17.34,17.88,,,Peat
+DATA,18596,5213,17.88,21.16,,,"Thin layers of sand, clay and silts."
+DATA,18597,5213,21.16,22.29,,,Silt
+DATA,18598,5213,22.29,23.41,,,"Silt with Sand"
+DATA,18599,5213,23.41,24.86,,,Sand
+
+GROUP,TEPT
+HEADING,TEPT_ID,TEST_ID,TEPT_BASE,TEPT_METH,TEPT_CREW,TEPT_STAR,TEPT_ENDD,TEPT_REM
+DATA,5,954,,,,,,"Frozen samples from bottom of an excavation for a freeway tunnel"
+
+GROUP,WATR
+HEADING,WATR_ID,TEST_ID,WATR_DPTH,WATR_DATE,WATR_REM
+DATA,496,949,2.4,,"Shibara indicates groundwater was 2.4 m deep before earthquake"
+DATA,497,949,3.5,,"Shibara indicates groundwater was 3.5 m deep before earthquake"
+DATA,498,949,4,,"Groundwater level described by Elgamal et al."
+
